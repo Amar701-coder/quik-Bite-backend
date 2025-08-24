@@ -1,0 +1,108 @@
+{
+  "restaurants": [
+    {
+      "id": "1",
+      "name": "rest1"
+    }
+  ],
+  "tables": [
+    {
+      "id": "1",
+      "restaurantId": 1,
+      "name": "Table 1",
+      "occupancy": 2
+    },
+    {
+      "id": "2",
+      "restaurantId": 1,
+      "name": "Table 2",
+      "occupancy": 4
+    },
+    {
+      "id": "3",
+      "restaurantId": 1,
+      "name": "Table 3",
+      "occupancy": 6
+    },
+    {
+      "id": "4",
+      "restaurantId": 1,
+      "name": "Table 4",
+      "occupancy": 2
+    },
+    {
+      "id": "5",
+      "restaurantId": 1,
+      "name": "Table 5",
+      "occupancy": 8
+    },
+    {
+      "id": "6",
+      "restaurantId": 1,
+      "name": "Table 6",
+      "occupancy": 4
+    }
+  ],
+  "timeSlots": [
+    {
+      "id": "1",
+      "slot": "10am-11am"
+    },
+    {
+      "id": "2",
+      "slot": "11am-12pm"
+    },
+    {
+      "id": "3",
+      "slot": "12pm-1pm"
+    },
+    {
+      "id": "4",
+      "slot": "1pm-2pm"
+    },
+    {
+      "id": "5",
+      "slot": "2pm-3pm"
+    },
+    {
+      "id": "6",
+      "slot": "3pm-4pm"
+    },
+    {
+      "id": "7",
+      "slot": "4pm-5pm"
+    },
+    {
+      "id": "8",
+      "slot": "5pm-6pm"
+    },
+    {
+      "id": "9",
+      "slot": "6pm-7pm"
+    },
+    {
+      "id": "10",
+      "slot": "7pm-8pm"
+    },
+    {
+      "id": "11",
+      "slot": "8pm-9pm"
+    },
+    {
+      "id": "12",
+      "slot": "9pm-10pm"
+    },
+    {
+      "id": "13",
+      "slot": "10pm-11pm"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "8f51",
+      "tableId": "1",
+      "timeSlotId": "1",
+      "restaurantId": 1
+    }
+  ]
+}
